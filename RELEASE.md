@@ -36,7 +36,7 @@ The [official release guide](https://geminicli.com/docs/extensions/releasing/#li
 
 ## Repository metadata
 
-- Description: Build, preview, publish, and improve landing pages from Gemini CLI using Pageree's hosted MCP server.
+- Description: Create and publish pages, forms, quizzes, presentations, demos and courses from Gemini CLI, through Pageree's hosted MCP server.
 - Website: https://pageree.com/docs#gemini-cli
 - Gallery topic: `gemini-cli-extension`
 

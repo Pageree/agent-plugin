@@ -1,8 +1,8 @@
 # Pageree
 
-Pageree lets your AI assistant publish landing pages that collect leads, then read how visitors behave and improve each page with you.
+Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it.
 
-This plugin connects Antigravity to Pageree's hosted server and adds the Landing Page Guru skill, which guides the offer, copy, design, forms and measurement of a page.
+This plugin connects Antigravity to Pageree's hosted server and adds the Landing Page Guru skill, which guides the offer, copy, design, forms and measurement of a landing page. For every other kind, Pageree's own guidance comes from the server.
 
 ## Requirements
 
@@ -10,9 +10,9 @@ You need a [Pageree account](https://console.pageree.com/signup). There is no AP
 
 ## Try it
 
-- Build and publish a landing page for my business with a lead form
-- Send the leads from my landing page to my email
-- Show me how my landing page is doing and what to change
+- Make a short narrated demo of my product, ending with a link to sign up
+- Build and publish a page for my business with a form that sends enquiries to my email
+- Show me how my page is doing and what to change
 
 Publishing makes a page public, so review the preview and confirm the destination before asking the agent to publish.
 

@@ -1,6 +1,6 @@
 {
   "name": "pageree",
-  "description": "Pageree lets your AI assistant publish landing pages that collect leads, then read how visitors behave and improve each page with you.",
+  "description": "Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it.",
   "owner": {
     "name": "Pageree",
     "email": "support@pageree.com"
@@ -9,7 +9,7 @@
     {
       "name": "pageree",
       "source": "./",
-      "description": "Pageree lets your AI assistant publish landing pages that collect leads, then read how visitors behave and improve each page with you."
+      "description": "Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it."
     }
   ]
 }

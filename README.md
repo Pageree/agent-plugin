@@ -2,9 +2,9 @@
 
 <img src="assets/logo.svg" alt="Pageree" width="64" height="64">
 
-Pageree lets your AI assistant publish landing pages that collect leads, then read how visitors behave and improve each page with you.
+Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it.
 
-This plugin connects your assistant to Pageree's hosted server and adds the Landing Page Guru skill, which guides the offer, copy, design, forms and measurement of a page.
+This plugin connects your assistant to Pageree's hosted server and adds the Landing Page Guru skill, which guides the offer, copy, design, forms and measurement of a landing page. For every other kind, Pageree's own guidance comes from the server.
 
 ## Requirements
 
@@ -59,6 +59,10 @@ The endpoint ends at `/`. Do not append `/mcp` or `/sse`.
 **Create a draft**
 
 > Use Pageree to create a landing page for my product. Start by asking about the product, audience, and desired action. Show me a draft preview before publishing.
+
+**Make a demo**
+
+> Use Pageree to make a short narrated demo of my product, ending with a link to sign up. Show me the preview before publishing.
 
 **Publish a reviewed draft**
 
