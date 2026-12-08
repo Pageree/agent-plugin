@@ -1,7 +1,7 @@
 {
   "name": "pageree",
-  "version": "1.0.0",
-  "description": "Pageree lets your AI assistant publish landing pages that collect leads, then read how visitors behave and improve each page with you.",
+  "version": "1.1.0",
+  "description": "Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it.",
   "author": {
     "name": "Pageree",
     "email": "support@pageree.com"
@@ -9,5 +9,5 @@
   "homepage": "https://pageree.com",
   "repository": "https://github.com/Pageree/agent-plugin",
   "license": "MIT",
-  "keywords": ["landing-pages", "lead-capture", "forms", "analytics", "hosting", "mcp"]
+  "keywords": ["pages", "forms", "quizzes", "presentations", "demos", "courses", "landing-pages", "analytics", "hosting", "mcp"]
 }
